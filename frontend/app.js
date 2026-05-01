@@ -1,5 +1,5 @@
 // 🔁 CHANGE THIS AFTER DEPLOYMENT
-const ws = new WebSocket('ws://localhost:3000');
+const ws = new WebSocket('https://noise-monitor-8un7.onrender.com');
 
 const tablesDiv = document.getElementById('tables');
 const charts = [];
